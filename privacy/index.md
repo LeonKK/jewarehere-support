@@ -1,8 +1,7 @@
 **Privacy Policy**
 
+JewAreHere does not collect, store, sell, or use personal data for analytics, advertising, or tracking.
 
-This app does not collect, store, share, or transmit any personal data.
+Location information is used only when needed to provide location-dependent Jewish calendar information and times.
 
-All calculations and features run entirely on the user’s device.
-
-No analytics, accounts, tracking, or third party data services are used.
+The app does not require an account and does not use analytics, advertising, or tracking technologies.
