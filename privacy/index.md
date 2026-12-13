@@ -1,7 +1,11 @@
 **Privacy Policy**
 
-JewAreHere does not collect, store, sell, or use personal data for analytics, advertising, or tracking.
+Last updated: 13 December 2026
 
-Location information is used only when needed to provide location-dependent Jewish calendar information and times.
+JewAreHere has no accounts, advertising, analytics or tracking. The developer receives no personal data.
 
-The app does not require an account and does not use analytics, advertising, or tracking technologies.
+**Location:** used while you use the app, or from a city you choose, to calculate the Jewish date and times. City search uses Apple's mapping services. The coordinates, time zone and Israel/diaspora setting are sent to Hebcal (hebcal.com) over HTTPS.
+
+**Readings:** opening the haftarah or daily psalms sends only the passage reference to Sefaria (sefaria.org).
+
+**On your device:** settings, the chosen location, saved calendar results, downloaded passages, and any yahrzeits or birthdays (with names) you add. Widgets and Siri read a local copy of calendar times. Reminders are scheduled by iOS on your device. Deleting the app removes this data, subject to your own device backups.
